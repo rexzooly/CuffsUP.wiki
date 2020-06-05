@@ -8,4 +8,4 @@ New pages and topics will be added soon as we have them working, sorry this migh
 * Installing
 * Using the Config
 * Default Commands and Keybindings
-* Changelogs
+* [Change Logs](https://github.com/rexzooly/CuffsUP/wiki/Change-Logs)
